@@ -2,6 +2,8 @@
 
 The [spider](https://github.com/spider-rs/spider) project ported to Node.js
 
+> **Status:** This package is built on the open source spider crate, and 2.54 is the final feature version of that crate. Security fixes to the crate still ship as 2.54.x releases. New engine work now happens in the private code behind [Spider Cloud](https://spider.cloud/?utm_source=github&utm_medium=readme&utm_campaign=spider-nodejs&utm_content=status).
+
 ## Getting Started
 
 1. `npm i @spider-rs/spider-rs --save`
@@ -122,7 +124,7 @@ const { links, pages } = await crawl('https://spider.cloud')
 console.log(pages)
 ```
 
-The same engine also runs as a managed service. You can [scrape a single URL in the browser](https://spider.cloud/web-scraper/?utm_source=github&utm_medium=readme&utm_campaign=spider-nodejs) to see its output before you install anything.
+If you would rather not run the crawler yourself, Spider also has a hosted web scraping API. You can [scrape a single URL in the browser](https://spider.cloud/web-scraper/?utm_source=github&utm_medium=readme&utm_campaign=spider-nodejs) to see its output before you install anything.
 
 ## Benchmarks
 
